@@ -1,0 +1,1 @@
+# iot-estres-termico
