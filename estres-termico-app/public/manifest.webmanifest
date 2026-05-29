@@ -1,0 +1,9 @@
+{
+  "name": "40°C a la sombra",
+  "short_name": "40°C",
+  "start_url": "/trabajador001",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "description": "Monitorización IoT de estrés térmico por calor"
+}
